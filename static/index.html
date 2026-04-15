@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Text Embedder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Text Embedder</h1>
+    <p class="subtitle">Enter any text below to generate its embedding vector.</p>
+
+    <div class="input-group">
+      <textarea id="text-input" placeholder="Enter text here..." rows="4"></textarea>
+      <button id="embed-btn">Embed</button>
+    </div>
+
+    <div id="result-section" class="hidden">
+      <h2>Embedding Vector <span id="dimension-label"></span></h2>
+      <pre id="vector-output"></pre>
+    </div>
+
+    <div id="error-section" class="hidden">
+      <p id="error-msg"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
